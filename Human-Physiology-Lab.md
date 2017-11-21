@@ -1,2 +1,3 @@
-Bio 211 Experimental Design and Data Analysis
+Bio 211 Biostatistics and Experimental Design
+
 Lab 1 Human Physiology
