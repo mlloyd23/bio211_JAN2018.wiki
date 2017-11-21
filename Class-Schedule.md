@@ -43,23 +43,26 @@ Animal behavior
 ### Lecture 2 Feb 2
 Last lecture
 
-| Week 1| Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-| --- | --- |
-| Week 2| Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-| --- | --- |
-| Week 3| Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-| --- | --- |
-| Week 4| Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-| --- | --- |
+| Week 1| Lecture | Lab | 
+| --- | --- | --- |
+| Monday | Introduction| Human Physiology|
+| Wednesday | Variable types | Sampling, population board|
+| Friday| Experimental Design | No lab |
+
+| Week 2| Lecture | Lab | 
+| --- | --- | --- |
+| Monday | ANOVA | Set up Plant Growth |
+| Wednesday | Regression | Seed Dispersal |
+| Friday| Multiple Regression | No lab |
+
+| Week 3| Lecture | Lab | 
+| --- | --- | --- |
+| Monday | Nonparametrics ChiSq| Set up Microbiology |
+| Wednesday | Nonparametrics KW, Spearman| Measure Microbiology|
+| Friday| Assumptions | No lab |
+
+| Week 4| Lecture | Lab | 
+| --- | --- | --- |
+| Monday | Assumptions | Measure Plants|
+| Wednesday | Explorations| Animal Behavior|
+| Friday| Last class| No lab |
