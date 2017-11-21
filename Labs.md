@@ -7,3 +7,5 @@
 [Lab 4 Seed Dispersal](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-4-Seed-Dispersal)
 
 [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology)
+
+[Lab 6 Animal Behavior](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-6-Animal-Behavior)
