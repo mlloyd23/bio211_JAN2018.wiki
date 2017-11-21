@@ -2,7 +2,7 @@
 
 [Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
-Assignments
+[Assignments](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignments)
 
 Labs
 
