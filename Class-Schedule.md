@@ -42,3 +42,24 @@ Exploration
 Animal behavior
 ### Lecture 2 Feb 2
 Last lecture
+
+| Week 1| Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+| --- | --- |
+| Week 2| Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+| --- | --- |
+| Week 3| Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+| --- | --- |
+| Week 4| Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+| --- | --- |
