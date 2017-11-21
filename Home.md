@@ -1,6 +1,6 @@
 # Biology 211: Biostatistics and Experimental Design Wiki Page
 
-Syllabus 
+[Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
 Assignments
 
