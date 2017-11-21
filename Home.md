@@ -4,7 +4,7 @@
 
 [Assignments](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignments)
 
-Labs
+[Labs](https://github.com/mlloyd23/bio211_JAN2018/wiki/Labs)
 
 Class Schedule
 
