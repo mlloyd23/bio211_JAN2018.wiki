@@ -1,8 +1,8 @@
 | Week 1| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
-| Monday | Lecture 1 Introduction| Lab 1 Human Physiology|
-| Wednesday | Lecture 2 Variable types | Lab 2 Sampling, population board|
-| Friday| Lecture 3 Experimental Design | No lab |
+| Monday | Lecture 1 Introduction | Lab 1 Human Physiology|
+| Wednesday | Lecture 2 Experimental Design | Lab 2 Sampling, population board|
+| Friday| Lecture 3 Descriptive Statistics | No lab |
 
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
