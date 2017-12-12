@@ -1,6 +1,6 @@
 | Week 1| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
-| Monday Jan 8| Lecture 1 Introduction | Lab 1 Human Physiology|
+| Monday Jan 8| Lecture 1 Introduction | [Lab 1 Human Physiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Human-Physiology-Lab)|
 | Wednesday Jan 10| Lecture 2 Experimental Design | Lab 2 Sampling, population board|
 | Friday Jan 12| Lecture 3 Descriptive Statistics | No lab |
 
