@@ -2,9 +2,15 @@
 
 [Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
-[Assignments](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignments)
+[Class Schedule](https://github.com/mlloyd23/bio211_JAN2018/wiki/Class-Schedule)
+
+Lectures
 
 [Labs](https://github.com/mlloyd23/bio211_JAN2018/wiki/Labs)
 
-[Class Schedule](https://github.com/mlloyd23/bio211_JAN2018/wiki/Class-Schedule)
+[Assignments](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignments)
+
+
+
+
 
