@@ -18,6 +18,6 @@
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| Lecture 10 Assumptions | Measure [https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth](Lab 3 Plant Growth) |
+| Monday Jan 29| Lecture 10 Assumptions | Measure [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
 | Wednesday Jan 31| Lecture 11 Explorations| Lab 6 Animal Behavior|
 | Friday Feb 2| Lecture 12 Last class| No lab |
