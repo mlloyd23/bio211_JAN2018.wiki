@@ -1,4 +1,6 @@
-# Biology 211: Biostatistics and Experimental Design Wiki Page
+# Biology 211: Biostatistics and Experimental Design January 2018
+
+Wiki Page
 
 [Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
