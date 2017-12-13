@@ -1,5 +1,5 @@
 # Biology 211: Biostatistics and Experimental Design January 2018
-##Course Wiki Page
+## Course Wiki Page
 
 [Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
