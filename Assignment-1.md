@@ -1,4 +1,4 @@
-#Due Wednesday 1/10/18 at the start of class
+# Due Wednesday 1/10/18 at the start of class
 
 Read an article in a biology journal of your choice
 
