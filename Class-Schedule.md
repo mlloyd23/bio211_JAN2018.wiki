@@ -26,12 +26,12 @@
 | Week 1| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
 | Monday Jan 8| Nothing due | Nothing due |
-| Wednesday Jan 10| Questionnaire, Human Subjects Training, and Assignment 1 | Nothing due |
-| Friday Jan 12| XX | NA |
+| Wednesday Jan 10| Questionnaire & Human Subjects Training | Nothing due |
+| Friday Jan 12| R downloaded and installed, Assignment 1 Article Review | NA |
 
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
-| Monday Jan 15| XX | XX |
+| Monday Jan 15| Assignment 2 Intro to R | XX |
 | Wednesday Jan 17| XX | XX |
 | Friday Jan 19| XX | NA |
 
