@@ -1,4 +1,4 @@
-Lecture 1
+[Lecture 1](https://github.com/mlloyd23/bio211_JAN2018/blob/master/1%20Introduction.pptx)
 
 Lecture 2
 
