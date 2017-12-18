@@ -1,1 +1,1 @@
-Info here
+m/((n)(size))=N/10,000  
