@@ -1,15 +1,11 @@
-Class Introduction
+###Class Introduction
 
 Syllabus
 
-Questionnaire
-
-Introduction to R Resources:
-
-https://www.r-bloggers.com/how-to-learn-r-2/#h.nl3rvdr3ycsc
-
-[Download R](https://cran.r-project.org/)
+[Questionnaire](https://github.com/mlloyd23/bio211_JAN2018/blob/master/questionaire.docx)
 
 [Human Subjects Training](https://phrp.nihtraining.com/users/login.php)
 
-Assignment 1
+[Assignment 1](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-1-Article-Summary)
+
+[Powerpoint slides](https://github.com/mlloyd23/bio211_JAN2018/blob/master/1%20Introduction.pptx)
