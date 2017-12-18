@@ -1,6 +1,6 @@
 [Home](https://github.com/mlloyd23/bio211_JAN2018/wiki)
 
-[Schedul](https://github.com/mlloyd23/bio211_JAN2018/wiki/Class-Schedule)
+[Schedule](https://github.com/mlloyd23/bio211_JAN2018/wiki/Class-Schedule)
 
 [Lectures](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lectures)
 
