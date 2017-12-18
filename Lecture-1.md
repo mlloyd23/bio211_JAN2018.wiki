@@ -1,4 +1,4 @@
-###Class Introduction
+### Class Introduction
 
 Syllabus
 
