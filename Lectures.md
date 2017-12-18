@@ -1,6 +1,6 @@
 [Lecture 1](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-1)
 
-Lecture 2
+[Lecture 2](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-2)
 
 Lecture 3
 
