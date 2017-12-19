@@ -31,7 +31,7 @@
 
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
-| Monday Jan 15| XX | XX |
+| Monday Jan 15| Assignment 3 Intro to R | XX |
 | Wednesday Jan 17| XX | XX |
 | Friday Jan 19| XX | NA |
 
