@@ -1,8 +1,10 @@
+Lectures are held Monday, Wednesday, and Friday 8:15-10 in room ?
+
 [Lecture 1](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-1)
 
 [Lecture 2](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-2)
 
-Lecture 3
+[Lecture 3](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-3)
 
 Lecture 4
 
