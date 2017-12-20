@@ -1,9 +1,15 @@
 # Biology 211: Biostatistics and Experimental Design
+
 Winter 2018
+
 Melanie Lloyd 
+
 email address: melaniel@middlebury.edu
+
 office: McCardell Bicentennial Hall Rm 373
+
 8:15-10:15 Monday, Wednesday, and Friday
+
 Labs Monday and Wednesday 1:00-3:30
 
 ## Course Objectives
@@ -24,7 +30,11 @@ Arrive to class and lab prepared, on time, and with your laptop. There will be m
 ## Evaluation
 
 Assignments 50 (10 assignments, 5 points each)
+
 Attendance and participation 5 points
+
 Mid term open book test 10 points
+
 Final paper 10 points
+
 Final exam 25 points
