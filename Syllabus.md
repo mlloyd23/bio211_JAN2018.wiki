@@ -52,3 +52,5 @@ Final exam 25 points
 
 Students with documented disabilities who believe that they may need accommodations in this class are encouraged to contact me as early in the semester as possible to ensure that any necessary accommodations can be implemented in a
 timely fashion. Assistance is available to eligible students through the ADA Office. Please contact Jodi Litchfield, ADA coordinator (litchfie@middlebury.edu). All discussions will remain confidential.
+
+The design of this course and syllabus is based on Sallie Sheldon’s Bio 211 and David Allen’s Winter 2012 Bio 211. I would like to thank them for sharing their course material.
