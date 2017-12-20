@@ -19,7 +19,7 @@ Labs Monday and Wednesday 1:00-3:30
 This course is a basic introduction to the design of biological experiments and analysis of data. We will explore examples across biology, including human physiology, microbiology, and ecology. You will gain experience in this course in the following areas:
 * Designing experiments
 * Describing data: standard descriptive statistics, frequency distributions, measures of variability
-* Choosing and performing basic statistical tests: binomial, chi-square, t-test, Mann–Whitney U, ANOVA, Kruskal–Wallis, Pearson’s correlation, Spearman’s rank correlation, simple and multiple regression
+* Choosing and performing basic statistical tests
 * Presenting your data graphically, writing about it, and describing it in oral presentations.
 
 ## Readings, github, and statistical software
