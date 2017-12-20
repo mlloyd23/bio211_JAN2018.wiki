@@ -1,14 +1,16 @@
 # Biology 211: Biostatistics and Experimental Design
 
-Winter 2018
+## Winter 2018
 
-Melanie Lloyd 
+### Melanie Lloyd 
 
 email address: melaniel@middlebury.edu
 
-office: McCardell Bicentennial Hall Rm 373
+office: McCardell Bicentennial Hall Rm 373 (MWF, or by appointment)
 
-8:15-10:15 Monday, Wednesday, and Friday
+TA: Grace Zhang gzhang@middlebury.edu 
+
+Lectures 8:15-10:15 Monday, Wednesday, and Friday
 
 Labs Monday and Wednesday 1:00-3:30
 
@@ -21,11 +23,18 @@ This book is generously provided in full online at [https://sunsetridgemsbiology
 
 All course materials are provided to you on the course github page at [https://github.com/mlloyd23/bio211_JAN2018/wiki](https://github.com/mlloyd23/bio211_JAN2018/wiki). If you find something you need is missing from the page, please contact me!
 
-The statistical software we will use in this course is RStudio. I can be downloaded at [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/) (the RStudio Desktop free version). It is expected that you have this up and running on your own laptop by the beginning of class on Friday 1/12/18. 
+The statistical software we will use in this course is RStudio. It can be downloaded at [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/) (the RStudio Desktop free version). It is expected that you have this up and running on your own laptop by the beginning of class on Friday 1/12/18. 
 
 ## Course policies and expectations
 
-Arrive to class and lab prepared, on time, and with your laptop. There will be many hands-on tutorials in this class and you are expected to be following along on your computer. If you arrive late or under prepared for class, you will receive one warning. After that, your grade will be affected. If you have any conflicts with anything on the class schedule, please contact me as soon as you identify the conflict, and no later than 24 hours prior to the meeting or deadline. 
+Arrive to class and lab prepared, on time, and with your laptop. There will be many hands-on tutorials in this class and you are expected to be following along on your computer. If you arrive late or are under prepared for class, you will receive one warning. After that, your grade will be affected. If you have any conflicts with anything on the class schedule, please contact me as soon as you identify the conflict, and no later than 24 hours prior to the meeting or deadline. 
+
+Cell phones are not to be used in class. If this is a continuing problem, your grade will be affected. 
+
+Late assignments will lose 1 letter grade for every day it's late
+
+Some of the work in this course is meant to be collaborative and some is meant to be independent. With the exception of the final exam, you may discuss assignments with classmates but you must turn in your own original work. If the allowed level of collaboration is unclear for any assignment, please ask!
+
 
 ## Evaluation
 
@@ -38,3 +47,8 @@ Mid term open book test 10 points
 Final paper 10 points
 
 Final exam 25 points
+
+## ADA Accommodations
+
+Students with documented disabilities who believe that they may need accommodations in this class are encouraged to contact me as early in the semester as possible to ensure that any necessary accommodations can be implemented in a
+timely fashion. Assistance is available to eligible students through the ADA Office. Please contact Jodi Litchfield, ADA coordinator (litchfie@middlebury.edu). All discussions will remain confidential.
