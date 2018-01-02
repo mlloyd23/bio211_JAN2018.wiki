@@ -7,8 +7,8 @@
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
 | Monday Jan 15| [Lecture 4](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-4) Testing for Differences | Set up [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
-| Wednesday Jan 17| Lecture 5 ANOVA & Transformations| [Lab 4 Seed Dispersal](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-4-Seed-Dispersal) |
-| Friday Jan 19| Lecture 6 Nonparametric tests of difference | No lab |
+| Wednesday Jan 17| Lecture 5 ANOVA & Question before quiz| [Lab 4 Seed Dispersal](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-4-Seed-Dispersal) |
+| Friday Jan 19| Quiz & Lecture 6 Nonparametric tests of difference | No lab |
 
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
