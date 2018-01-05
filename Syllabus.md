@@ -2,7 +2,7 @@
 
 ## Winter 2018
 
-### Melanie Lloyd 
+### Instructor: Melanie Lloyd 
 
 email address: melaniel@middlebury.edu
 
@@ -20,16 +20,24 @@ This course is a basic introduction to the design of biological experiments and 
 * Designing experiments
 * Describing data: standard descriptive statistics, frequency distributions, measures of variability
 * Choosing and performing basic statistical tests
-* Presenting your data graphically, writing about it, and describing it in oral presentations.
+* Presenting your data graphically, writing about it, and describing it in oral presentations
+* Troubleshooting data analysis with online tools
 
 ## Readings, github, and statistical software
 
 Text: Choosing and Using Statistics: A Biologist's Guide Third Edition by Calvin Dytham
+
 This book is generously provided in full online at [https://sunsetridgemsbiology.wikispaces.com/file/view/Choosing+and+Using+Statistics.pdf](https://sunsetridgemsbiology.wikispaces.com/file/view/Choosing+and+Using+Statistics.pdf)
 
-All course materials are provided to you on the course github page at [https://github.com/mlloyd23/bio211_JAN2018/wiki](https://github.com/mlloyd23/bio211_JAN2018/wiki). If you find something you need is missing from the page, please contact me!
+All course materials are provided to you on the course github page at [https://github.com/mlloyd23/bio211_JAN2018/wiki](https://github.com/mlloyd23/bio211_JAN2018/wiki). 
 
-The statistical software we will use in this course is RStudio. It can be downloaded at [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/) (the RStudio Desktop free version). It is expected that you have this up and running on your own laptop by the beginning of class on Friday 1/12/18. 
+If you find something you need is missing from the page, please contact me!
+
+The statistical software we will use in this course is RStudio. It can be downloaded at [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/) (the RStudio Desktop free version). 
+
+It is expected that you have this up and running on your own laptop by the beginning of class on Friday 1/12/18. 
+
+[Helpful Online Resources](https://github.com/mlloyd23/bio211_JAN2018/wiki/Helpful-Resources)
 
 ## Course policies and expectations
 
