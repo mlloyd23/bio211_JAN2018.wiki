@@ -1,4 +1,4 @@
-Lectures are held Monday, Wednesday, and Friday 8:15-10 in room ?
+Lectures are held Monday, Wednesday, and Friday 8:15-10 in room 467
 
 [Lecture 1](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-1)
 
