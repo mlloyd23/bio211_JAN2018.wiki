@@ -10,9 +10,9 @@ office: McCardell Bicentennial Hall Rm 373 (MWF, or by appointment)
 
 TA: Grace Zhang gzhang@middlebury.edu 
 
-Lectures 8:15-10:15 Monday, Wednesday, and Friday
+Lectures 8:15-10:15 Monday, Wednesday, and Friday rm 467
 
-Labs Monday and Wednesday 1:00-3:30
+Labs Monday and Wednesday 1:00-3:30 rm 467
 
 ## Course Objectives
 
