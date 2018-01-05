@@ -1,6 +1,6 @@
 ### Class Introduction
 
-Syllabus
+[Syllabus](https://github.com/mlloyd23/bio211_JAN2018/wiki/Syllabus)
 
 [Questionnaire](https://github.com/mlloyd23/bio211_JAN2018/blob/master/questionaire.docx)
 
