@@ -43,6 +43,6 @@
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| XX | XX |
-| Wednesday Jan 31| XX | XX |
+| Monday Jan 29| Assignment 9 | XX |
+| Wednesday Jan 31| Assignment 10 | XX |
 | Friday Feb 2| Final paper, Final exam | NA | 
