@@ -12,7 +12,7 @@
 
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 22| Lecture 7 Nonparametric tests of difference | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
+| Monday Jan 22| [Lecture 7](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-7) Nonparametric tests of difference | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
 | Wednesday Jan 24| Lecture 8 Correlation and Regression | Measure [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
 | Friday Jan 26| Lecture 9 Multiple Regression | No lab |
 
