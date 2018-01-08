@@ -1,6 +1,6 @@
 ### Due Wednesday 1/10/18 at the start of class
 
-Read an article in a biology journal of your choice
+Read a peer review article in a biology journal of your choice
 
 Pay close attention to the Method and Results sections
 
@@ -15,3 +15,5 @@ Did their results support the hypothesis? Explain
 What statistical test did they perform?
 
 Cite the article
+
+Please turn in a paper copy
