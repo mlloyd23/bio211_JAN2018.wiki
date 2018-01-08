@@ -26,18 +26,18 @@
 | Week 1| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
 | Monday Jan 8| Nothing due | Questionnaire |
-| Wednesday Jan 10| Human Subjects Training & Assignment 1 Article Summary | Nothing due |
-| Friday Jan 12| R downloaded and installed, Assignment 2 Sampling Board Lab Worksheet | NA |
+| Wednesday Jan 10| Human Subjects Training & [Assignment 1](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-1-Article-Summary) Article Summary | Nothing due |
+| Friday Jan 12| R downloaded and installed, [Assignment 2](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-2-Sampling-Board-Lab-Worksheet) Sampling Board Lab Worksheet | NA |
 
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
-| Monday Jan 15| Assignment 3 Intro to R | XX |
-| Wednesday Jan 17| Assignment 4 Testing for differences | XX |
-| Friday Jan 19| Assignment 5 Sampling board lab write  up | NA |
+| Monday Jan 15| [Assignment 3](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-3-Intro-to-R) Intro to R | XX |
+| Wednesday Jan 17| [Assignment 4](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4) Testing for differences | XX |
+| Friday Jan 19| [Assignment 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5) Sampling board lab write  up | NA |
 
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 22| Assignment 6 | XX |
+| Monday Jan 22| [Assignment 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4-Testing-for-differences) | XX |
 | Wednesday Jan 24| Assignment 7 | XX |
 | Friday Jan 26| Assignment 8 | NA |
 
