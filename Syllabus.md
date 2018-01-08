@@ -6,7 +6,11 @@
 
 email address: melaniel@middlebury.edu
 
-office: McCardell Bicentennial Hall Rm 373 (MWF, or by appointment)
+office: McCardell Bicentennial Hall Rm 373 
+
+office hours: Monday, Wednesday 10:30-12 or by appointment
+
+It is best to contact me via email. I will respond to emails generally during working hours. If you don't hear from me within by the next working day, feel free to re-send your email. 
 
 TA: Grace Zhang gzhang@middlebury.edu 
 
