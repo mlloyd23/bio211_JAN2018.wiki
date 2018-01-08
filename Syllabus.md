@@ -49,6 +49,7 @@ Late assignments will lose 1 letter grade for every day it's late
 
 Some of the work in this course is meant to be collaborative and some is meant to be independent. With the exception of the final exam, you may discuss assignments with classmates but you must turn in your own original work. If the allowed level of collaboration is unclear for any assignment, please ask!
 
+Please see [Middlebury's Honor Code](http://www.middlebury.edu/academics/administration/newfaculty/handbook/honorcode) if you need any clarification about academic integrity.
 
 ## Evaluation
 
