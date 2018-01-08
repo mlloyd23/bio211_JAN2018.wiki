@@ -57,7 +57,7 @@ Please see [Middlebury's Honor Code](http://www.middlebury.edu/academics/adminis
 
 ## Evaluation
 
-Assignments 50 (10 assignments, 5 points each)
+Assignments 50 points (10 assignments, 5 points each)
 
 Attendance and participation 5 points
 
