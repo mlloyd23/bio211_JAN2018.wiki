@@ -7,7 +7,7 @@ Human Subjects Training final page, Assignment 1
 ***
 
 
-Powerpoint Slides
+[Powerpoint slides](https://github.com/mlloyd23/bio211_JAN2018/blob/master/2%20Describing%20data.pptx)
 
 [Download R Studio](https://www.rstudio.com/products/RStudio/)
 
