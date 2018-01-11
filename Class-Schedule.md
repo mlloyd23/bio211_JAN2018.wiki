@@ -14,12 +14,12 @@
 | --- | --- | --- |
 | Monday Jan 22| [Lecture 7](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-7) Nonparametric tests of difference | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
 | Wednesday Jan 24| Lecture 8 Correlation and Regression | Measure [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
-| Friday Jan 26| Lecture 9 Multiple Regression | No lab |
+| Friday Jan 26| Lecture 9 Regression II | No lab |
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| Lecture 10 Advanced Statistics | Measure [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
-| Wednesday Jan 31| Lecture 11 Review | Lab 6 Animal Behavior|
+| Monday Jan 29| Lecture 10 Multiple Regression | Measure [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
+| Wednesday Jan 31| Lecture 11 Advanced Stats/Review | Lab 6 Animal Behavior|
 | Friday Feb 2| Lecture 12 Discuss exam, course evaluations | No lab |
 
 # Schedule of assignments
