@@ -9,6 +9,9 @@ R downloaded and installed, Assignment 2
 
 Powerpoint slides
 
+Assignment 3: Intro to R
+
+Example of an experimental design from Doing Science: Design, Analysis, and Communication of Scientific Research by Ivan Valiela
+
 ![Example experimental design](https://github.com/mlloyd23/bio211_JAN2018/blob/master/exp%20design%20example.png)
 
-Assignment 3: Intro to R
