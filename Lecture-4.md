@@ -13,4 +13,4 @@ Powerpoint slides
 
 [R script for class](https://github.com/mlloyd23/bio211_JAN2018/blob/master/lect4_class_script.R)
 
-Assignment 4: ?
+[Assignment 4 Testing for differences](https://github.com/mlloyd23/bio211_JAN2018/blob/master/4%20testing%20for%20differences.R)
