@@ -7,7 +7,7 @@ R downloaded and installed, Assignment 2
 ***
 
 
-Powerpoint slides
+[Lecture 3 Powerpoint slides](https://github.com/mlloyd23/bio211_JAN2018/blob/master/3%20Experimental%20Design.pptx)
 
 [Assignment 3 Intro to R](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-3-Intro-to-R)
 
