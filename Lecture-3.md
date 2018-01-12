@@ -13,6 +13,8 @@ R downloaded and installed, Assignment 2
 
 [Data for Assignment 3](https://github.com/mlloyd23/bio211_JAN2018/blob/master/Assingment3_data.xlsx)
 
+[R code lecture 3](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-3-R-code)
+
 Example of an experimental design from Doing Science: Design, Analysis, and Communication of Scientific Research by Ivan Valiela
 
 ![Example experimental design](https://github.com/mlloyd23/bio211_JAN2018/blob/master/exp%20design%20example.png)
