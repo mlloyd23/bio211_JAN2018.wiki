@@ -11,6 +11,6 @@ Powerpoint slides
 
 [M&Ms datasheet](https://docs.google.com/spreadsheets/d/1gNZmB-bK6oMaS70VJDB98ZqeOz19C6vesIt77_PW0jo/edit#gid=0)
 
-R script for class
+[R script for class](https://github.com/mlloyd23/bio211_JAN2018/blob/master/lect4_class_script.R)
 
 Assignment 4: ?
