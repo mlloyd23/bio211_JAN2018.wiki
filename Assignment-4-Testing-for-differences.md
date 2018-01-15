@@ -1,4 +1,3 @@
 ### Due 1/17/18 at the start of class
 
-Chi-square and t-test
-(link to R script that will be downloaded, completed, and e-mailed)
+[Assignment 4](https://github.com/mlloyd23/bio211_JAN2018/blob/master/4%20testing%20for%20differences.R)
