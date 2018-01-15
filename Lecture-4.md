@@ -7,7 +7,7 @@ Assignment 3 Intro to R
 ***
 
 
-Powerpoint slides
+[Powerpoint Slides](https://github.com/mlloyd23/bio211_JAN2018/blob/master/4%20Testing%20for%20Differences.pptx)
 
 [M&Ms datasheet](https://docs.google.com/spreadsheets/d/1gNZmB-bK6oMaS70VJDB98ZqeOz19C6vesIt77_PW0jo/edit#gid=0)
 
