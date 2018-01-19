@@ -10,4 +10,4 @@ Assignment 4
 
 Powerpoint slides
 
-Assignment 5 due 1/19/18
+[Assignment 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5-Human-Physiology-write-up) due 1/22/18
