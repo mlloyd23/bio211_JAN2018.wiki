@@ -6,7 +6,7 @@ Assignment 4
 
 
 ***
-R script for class
+[R script for class](https://github.com/mlloyd23/bio211_JAN2018/blob/master/anova.R)
 
 Powerpoint slides
 
