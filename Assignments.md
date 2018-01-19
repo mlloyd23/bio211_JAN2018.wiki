@@ -6,6 +6,6 @@
 
 [Assignment 4 Testing for differences](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4-Testing-for-differences)
 
-
+[Assignment 5 Human Physiology Lab Write up](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5-Human-Physiology-write-up)
 
 [Assignment 6 Transformations](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4-Testing-for-differences)
