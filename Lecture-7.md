@@ -1,8 +1,8 @@
-## Transformations
+## Non-parametric tests
 
 Due at the start of class:
 
-Assignment 6 Transformations
+Assignment 6
 
 ***
 
