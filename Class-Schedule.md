@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | Monday Jan 22| Quiz & [Lecture 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-6) Transformations | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
 | Wednesday Jan 24| Lecture 7 Nonparametric Tests | Measure [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
-| Friday Jan 26| Lecture 8 Regression I | No lab |
+| Friday Jan 26| Lecture 8 Correlation and Regression I | No lab |
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
