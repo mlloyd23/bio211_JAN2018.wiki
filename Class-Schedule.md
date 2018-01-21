@@ -38,11 +38,11 @@
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
 | Monday Jan 22| [Assignment 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5) Human Physiology Lab Write up | XX |
-| Wednesday Jan 24| Assignment 6 | XX |
-| Friday Jan 26| Assignment 7 | NA |
+| Wednesday Jan 24| [Assignment 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-6-Transformation) | XX |
+| Friday Jan 26| [Assignment 7](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-7) | NA |
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| Assignment 8 | XX |
-| Wednesday Jan 31| Assignment 9 | XX |
+| Monday Jan 29| [Assignment 8](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-8) | XX |
+| Wednesday Jan 31| [Assignment 9](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-9) | XX |
 | Friday Feb 2| Final paper, Final exam | NA | 
