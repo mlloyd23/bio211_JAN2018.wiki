@@ -10,4 +10,4 @@ Assignment 5 Human Physiology Lab Write up
 
 [data file for R script](https://github.com/mlloyd23/bio211_JAN2018/blob/master/sampling.txt) (To download as .txt, click on Raw, then right click, and save as)
 
-Powerpoint Slides
+[Powerpoint Slides](https://github.com/mlloyd23/bio211_JAN2018/blob/master/6%20Transformations.pptx)
