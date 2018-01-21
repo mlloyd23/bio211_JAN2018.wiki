@@ -7,20 +7,20 @@
 | Week 2| Lecture 8:15-10:15| Lab 1:00-3:30 | 
 | --- | --- | --- |
 | Monday Jan 15| [Lecture 4](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-4) Testing for Differences | Set up [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
-| Wednesday Jan 17| [Lecture 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-5) ANOVA & Review for quiz| [Lab 4 Seed Dispersal](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-4-Seed-Dispersal) |
-| Friday Jan 19| Quiz & [Lecture 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-6) Transformations | No lab |
+| Wednesday Jan 17| Class canceled | [Lab 4 Seed Dispersal](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-4-Seed-Dispersal) |
+| Friday Jan 19| [Lecture 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-5) ANOVA & Review for quiz | No lab |
 
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 22| [Lecture 7](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-7) Nonparametric tests of difference | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
-| Wednesday Jan 24| Lecture 8 Correlation and Regression | Measure [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
-| Friday Jan 26| Lecture 9 Regression II | No lab |
+| Monday Jan 22| Quiz & [Lecture 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lecture-6) Transformations | Set up [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
+| Wednesday Jan 24| Lecture 7 Nonparametric Tests | Measure [Lab 5 Microbiology](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-5-Microbiology) |
+| Friday Jan 26| Lecture 8 Regression I | No lab |
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| Lecture 10 Multiple Regression | Measure [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
-| Wednesday Jan 31| Lecture 11 Advanced Stats/Review | Lab 6 Animal Behavior|
-| Friday Feb 2| Lecture 12 Discuss exam, course evaluations | No lab |
+| Monday Jan 29| Lecture 9 Regression II | Measure [Lab 3 Plant Growth](https://github.com/mlloyd23/bio211_JAN2018/wiki/Lab-3-Plant-Growth) |
+| Wednesday Jan 31| Lecture 10 Multiple Regression | Lab 6 Animal Behavior|
+| Friday Feb 2| Lecture 11 Discuss exam, course evaluations | No lab |
 
 # Schedule of assignments
 | Week 1| Lecture 8:15-10:15| Lab 1:00-3:30 | 
@@ -33,16 +33,16 @@
 | --- | --- | --- |
 | Monday Jan 15| [Assignment 3](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-3-Intro-to-R) Intro to R | XX |
 | Wednesday Jan 17| [Assignment 4](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4) Testing for differences | XX |
-| Friday Jan 19| [Assignment 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5) Sampling board lab write  up | NA |
+| Friday Jan 19|  None | NA |
 
 | Week 3| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 22| [Assignment 6](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-4-Testing-for-differences) | XX |
-| Wednesday Jan 24| Assignment 7 | XX |
-| Friday Jan 26| Assignment 8 | NA |
+| Monday Jan 22| [Assignment 5](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-5) Human Physiology Lab Write up | XX |
+| Wednesday Jan 24| Assignment 6 | XX |
+| Friday Jan 26| Assignment 7 | NA |
 
 | Week 4| Lecture 8:15-10:15| Lab 1:00-3:30 |
 | --- | --- | --- |
-| Monday Jan 29| Assignment 9 | XX |
-| Wednesday Jan 31| Assignment 10 | XX |
+| Monday Jan 29| Assignment 8 | XX |
+| Wednesday Jan 31| Assignment 9 | XX |
 | Friday Feb 2| Final paper, Final exam | NA | 
