@@ -45,4 +45,4 @@
 | --- | --- | --- |
 | Monday Jan 29| [Assignment 8](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-8) | XX |
 | Wednesday Jan 31| [Assignment 9](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-9) | XX |
-| Friday Feb 2| Final paper, Final exam | NA | 
+| Friday Feb 2| [Final Paper](https://github.com/mlloyd23/bio211_JAN2018/wiki/Final-Paper), Final exam | NA | 
