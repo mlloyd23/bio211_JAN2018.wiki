@@ -13,6 +13,7 @@
 
 [Quiz](https://github.com/mlloyd23/bio211_JAN2018/blob/master/mid%20term%20quiz.docx)
 
+[Final Paper](https://github.com/mlloyd23/bio211_JAN2018/wiki/Final-Paper)
 
 
 
