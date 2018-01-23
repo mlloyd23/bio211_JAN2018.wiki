@@ -1,3 +1,1 @@
-Bio 211 Biostatistics and Experimental Design
-
-Lab 5 Microbiology
+[Lab handout](https://github.com/mlloyd23/bio211_JAN2018/blob/master/microbiology%20lab.docx)
