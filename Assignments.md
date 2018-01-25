@@ -10,8 +10,8 @@
 
 [Assignment 6 Transformations](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-6-Transformation)
 
-[Assignment 7](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-7)
+[Assignment 7 Nonparametric tests](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-7)
 
-[Assignment 8](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-8)
+[Assignment 8 Correlation and Regression](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-8)
 
 [Assignment 9](https://github.com/mlloyd23/bio211_JAN2018/wiki/Assignment-9)
