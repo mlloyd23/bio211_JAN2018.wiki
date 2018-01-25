@@ -1,0 +1,1 @@
+Last day of class. Final papers are due at the start of class and final exams are due by the end of class.
