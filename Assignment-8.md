@@ -1,1 +1,1 @@
-info here
+[Assignment 8 R Script](https://github.com/mlloyd23/bio211_JAN2018/blob/master/8%20correlations.R) to be downloaded, completed, and e-mailed to me before Monday 1/29/18
