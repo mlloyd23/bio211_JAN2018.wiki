@@ -9,7 +9,7 @@ These are the criteria I will be grading you on:
 I am only asking you to write the methods and results section so anything that would be included in the introduction (for example, motivation of the study, hypothesis, etc.) or discussion (interpretation of results) is **not** necessary to include.
 
 ## Format of final paper
-###Methods
+### Methods
 
 Experimental design
 
@@ -17,7 +17,7 @@ Data collected
 
 Data Analysis
 
-###Results
+### Results
 
 Overall summary
 
