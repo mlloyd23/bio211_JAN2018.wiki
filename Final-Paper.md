@@ -7,3 +7,21 @@ These are the criteria I will be grading you on:
 * Results report analyses and plots in text and do not include interpretation 
 
 I am only asking you to write the methods and results section so anything that would be included in the introduction (for example, motivation of the study, hypothesis, etc.) or discussion (interpretation of results) is **not** necessary to include.
+
+## Format of final paper
+###Methods
+
+Experimental design
+
+Data collected
+
+Data Analysis
+
+###Results
+
+Overall summary
+
+Results of analyses (refer to figures or tables in text)
+
+Figures with legends
+
