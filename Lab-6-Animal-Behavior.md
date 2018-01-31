@@ -1,3 +1,1 @@
-Bio 211 Biostatistics and Experimental Design
-
-Lab 6 Animal Behavior
+[Handout](https://github.com/mlloyd23/bio211_JAN2018/blob/master/animal%20behavior.docx)
