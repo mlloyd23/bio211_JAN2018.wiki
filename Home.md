@@ -17,6 +17,8 @@
 
 [Final Exam](https://github.com/mlloyd23/bio211_JAN2018/blob/master/final.docx)
 
+[Code from Wednesday's Lecture about working with non-parametric data](https://github.com/mlloyd23/bio211_JAN2018/wiki/Code-from-Wednesday's-lecture)
+
 
 
 
